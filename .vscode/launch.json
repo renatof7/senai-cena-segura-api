@@ -1,0 +1,1 @@
+{"configurations":[{"args":["main:app","--reload"],"console":"integratedTerminal","justMyCode":true,"module":"uvicorn","name":"API (uvicorn)","request":"launch","type":"debugpy"}],"version":"0.2.0"}
