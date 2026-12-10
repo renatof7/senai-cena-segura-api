@@ -1,0 +1,23 @@
+{
+  "modelo": "yolo11n.pt",
+  "dataset_avaliacao": "COCO128 (128 imagens rotuladas do COCO 2017)",
+  "map50_geral": 0.6737,
+  "map50_95_geral": 0.5059,
+  "ap50_classes_do_projeto": {
+    "person": 0.7848,
+    "bicycle": 0.4227,
+    "car": 0.2395,
+    "motorcycle": 1.0,
+    "bus": 0.7199,
+    "truck": 0.3797,
+    "cat": 1.0,
+    "dog": 0.9061,
+    "bottle": 0.4956,
+    "chair": 0.5405,
+    "laptop": 0.7756,
+    "cell phone": 0.2022
+  },
+  "latencia_media_ms_por_imagem": 134.2,
+  "imagens_latencia": 32,
+  "deteccoes_nas_imagens_de_latencia": 150
+}
