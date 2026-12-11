@@ -14,7 +14,7 @@ Checkpoint: quadro Kanban público configurado, repositório GitHub com branch `
 - **Validação/baseline:** YOLO11n pré-treinado avaliado no COCO128 — mAP50 **0,674**, mAP50-95 **0,506** (`docs/avaliacao-resultados.json`, amostras em `docs/amostras_anotadas/`). Ele detecta objetos genéricos, mas não EPIs: é o baseline que o fine-tuning precisa superar nas classes do problema.
 - **Preparação:** `scripts/prepare_dataset.py` processa o export YOLOv8 do Roboflow e gera `docs/dataset-report.json` (imagens por split, instâncias por classe).
 
-## Quadro Kanban — a concluir até 17/12/2026
-- Quadro público no Trello com colunas backlog, todo, doing, blocked, review e done.
-- Cards por etapa/sprint, com responsável e movimentação registrada.
-- Compartilhado com a tutora (natalia.arruda@edu.sc.senai.br) e link no README.
+## Quadro Kanban ✔
+- Quadro público no Trello: https://trello.com/b/Dfk9tXMe/cenasegura-projeto-avaliativo-modulo-2-senai
+- Colunas Backlog, To Do, Doing, Blocked, Review e Done; cards por sprint com responsável (Renato) e prazos de cada sprint, nas posições reais de progresso.
+- Compartilhado com a tutora (natalia.arruda@edu.sc.senai.br, membro do quadro) e link no README.
