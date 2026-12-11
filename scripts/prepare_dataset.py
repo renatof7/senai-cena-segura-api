@@ -82,6 +82,11 @@ def main() -> None:
         if not candidates:
             print("Nenhum zip em downloads/. Baixe o dataset no Roboflow (formato YOLOv8) e tente de novo.")
             raise SystemExit(1)
+        if len(candidates) > 1:
+            print("Há mais de um zip em downloads/. Apague os antigos ou informe o zip certo:")
+            for candidate in candidates:
+                print(f"  python scripts/prepare_dataset.py downloads/{candidate.name}")
+            raise SystemExit(1)
         zip_path = candidates[0]
 
     extract_dir = DOWNLOADS / "roboflow_export"
