@@ -1,10 +1,12 @@
 """Prepara o dataset de fine-tuning do CenaSegura (Sprint 2).
 
-Dataset: Mining Safety — PPE Detection (Roboflow Universe, licença MIT)
-https://universe.roboflow.com/mathimalardesingu/cv-cbi-mining-safety-t9phd
-7.444 imagens, 13 classes de EPI (incluindo as classes de violação
-No-Helmet, No-Vest etc.). A classe "Undefined" é descartada, restando
-12 classes — acima do mínimo de 10 do enunciado.
+Dataset: Construction Site Safety (Roboflow Universe, licença CC BY 4.0)
+https://universe.roboflow.com/roboflow-universe-projects/construction-site-safety
+Versão 30 (raw images): 717 imagens e 25 classes — EPIs, violações
+(NO-Hardhat, NO-Mask, NO-Safety Vest), pessoas, cones, máquinas e
+veículos de canteiro de obras. Acima do mínimo de 10 classes do
+enunciado. (O dataset Mining Safety foi descartado: a descrição
+prometia 13 classes, mas os dados reais tinham só 6.)
 
 Como baixar (uma vez, na Sprint 1/2):
 1. Crie uma conta gratuita em roboflow.com.
@@ -139,8 +141,8 @@ def main() -> None:
         encoding="utf-8",
     )
     report = {
-        "dataset": "Mining Safety — PPE Detection (Roboflow Universe, MIT)",
-        "url": "https://universe.roboflow.com/mathimalardesingu/cv-cbi-mining-safety-t9phd",
+        "dataset": f"Construction Site Safety (Roboflow Universe, CC BY 4.0) — {zip_path.name}",
+        "url": "https://universe.roboflow.com/roboflow-universe-projects/construction-site-safety",
         "classes_mantidas": keep,
         "classes_descartadas": [n for n in old_names if n.lower() in DROP_CLASSES],
         "imagens_por_split": split_images,
