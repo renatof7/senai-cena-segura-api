@@ -44,7 +44,7 @@ pytest -q                     # testes da preparação do dataset
 ## Gestão do projeto
 
 - **Sprints e branches:** uma branch `sprint-NN-...` por sprint, com pelo menos um commit de checkpoint dentro da janela do sprint; merges na `develop` ao fim de cada sprint e merge final na `main` no Sprint 5. Detalhes em `docs/SPRINTS.md`.
-- **Kanban (Trello):** <!-- link do quadro público entra aqui ainda no Sprint 1 -->
+- **Kanban (Trello):** [CenaSegura — Projeto Avaliativo Módulo 2 (SENAI)](https://trello.com/b/Dfk9tXMe/cenasegura-projeto-avaliativo-modulo-2-senai) — quadro público, compartilhado com a tutora.
 - **Checkpoint do Sprint 1:** `docs/sprint-01.md`.
 
 ## Autor
